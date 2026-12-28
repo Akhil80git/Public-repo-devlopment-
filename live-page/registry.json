@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798443935527,
+  "updatedAt": 1798444170190,
   "pages": {
     "6744t": {
       "slug": "6744t",
@@ -7,6 +7,13 @@
       "ownerLabel": "Akhil80git",
       "path": "live-page/6744t/index.html",
       "updatedAt": 1798443934852
+    },
+    "2654a": {
+      "slug": "2654a",
+      "name": "Live Showcase — Floating Parallax Atelier",
+      "ownerLabel": "Akhil80git",
+      "path": "live-page/2654a/index.html",
+      "updatedAt": 1798444169802
     }
   }
 }
